@@ -1,0 +1,9 @@
+@echo off
+echo Menjalankan Backend...
+start cmd /k "cd SIWARGI && mvnw spring-boot:run"
+
+echo Menjalankan Frontend...
+start cmd /k "cd frontend-siwargi && npm run dev"
+
+echo Menjalankan Cloudflared...
+start cmd /k "cloudflared tunnel --url http://localhost:5173"
